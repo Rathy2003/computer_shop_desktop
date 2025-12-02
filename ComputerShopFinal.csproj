@@ -436,6 +436,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="logo_computer.ico" />
+    <Content Include="readme.md" />
     <None Include="Resources\OIP__1_-removebg-preview.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
